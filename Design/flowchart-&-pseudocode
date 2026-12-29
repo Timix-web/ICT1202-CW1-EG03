@@ -1,1 +1,28 @@
+PSEUDOCODE
+
+START
+    DECLARE customerName, contact, eventName, eventType  
+    DECLARE eventDate, venue, venueAvailable  
+    DECLARE bookingValue, deposit, amountPaid 
+    DECLARE cancelRequest, cancellationDate, days  
+    DECLARE refundRate, refund, amountKept
+
+    CONSTANT DEPOSIT_RATE = 30
+    CONSTANT MIN_BOOKING = 100000
+    CONSTANT MAX_BOOKING = 20000000
+    CONSTANT MIN_DAYS = 0
+    CONSTANT MAX_DAYS = 365
+
+    OUTPUT "Enter customer name and contact:"  
+    INPUT customerName, contact  
+    OUTPUT "Enter event name, type and date:"  
+    INPUT eventName, eventType, eventDate  
+    OUTPUT "Enter venue:"  
+    INPUT venue  
+    OUTPUT "Is the venue available? (YES/NO)"  
+    INPUT venueAvailable  
+    IF venueAvailable <> "YES" THEN  
+        OUTPUT "Venue not available"  
+        STOP  
+    ENDIF  
 
