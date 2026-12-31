@@ -1,0 +1,7 @@
+Name: KON CHOL MARIEL ADIJA
+Reg. number: VU-BCS-2603-3542-EVE
+Role: C source file writer
+What I produced:
+- The cancellation receipt and refund summary in Src/Event_VenueHire.c
+My main commits (short commit IDs):
+c729b66 kon chol: Added cancellation receipt
