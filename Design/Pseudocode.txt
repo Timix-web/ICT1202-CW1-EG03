@@ -1,0 +1,83 @@
+PSEUDOCODE
+
+START
+    DECLARE customerName, contact, eventName, eventType  
+    DECLARE eventDate, venue, venueAvailable  
+    DECLARE bookingValue, deposit, amountPaid 
+    DECLARE cancelRequest, cancellationDate, days  
+    DECLARE refundRate, refund, amountKept
+
+    CONSTANT DEPOSIT_RATE = 30
+    CONSTANT MIN_BOOKING = 100000
+    CONSTANT MAX_BOOKING = 20000000
+    CONSTANT MIN_DAYS = 0
+    CONSTANT MAX_DAYS = 365
+
+    OUTPUT "Enter customer name and contact:"  
+    INPUT customerName, contact  
+    OUTPUT "Enter event name, type and date:"  
+    INPUT eventName, eventType, eventDate  
+    OUTPUT "Enter venue:"  
+    INPUT venue  
+    OUTPUT "Is the venue available? (YES/NO)"  
+    INPUT venueAvailable  
+    IF venueAvailable <> "YES" THEN  
+        OUTPUT "Venue not available"  
+        STOP  
+    ENDIF  
+
+    OUTPUT "Enter booking value:"
+    INPUT bookingValue
+    IF bookingValue < MIN_BOOKING OR bookingValue > MAX_BOOKING THEN
+        OUTPUT "Invalid booking value"
+        STOP
+    ENDIF
+
+    deposit = bookingValue * DEPOSIT_RATE / 100  
+    OUTPUT "Total hire:", bookingValue  
+    OUTPUT "Deposit required:", deposit  
+    OUTPUT "Enter amount paid:"  
+    INPUT amountPaid  
+    IF amountPaid < deposit OR amountPaid > bookingValue THEN  
+        OUTPUT "Invalid payment amount"  
+        STOP  
+    ENDIF  
+
+    OUTPUT "Customer:", customerName, contact  
+    OUTPUT "Event:", eventName, eventType, eventDate, venue  
+    OUTPUT "Booking confirmed"  
+
+    OUTPUT "Cancel booking? (YES/NO)"  
+    INPUT cancelRequest  
+    IF cancelRequest <> "YES" THEN  
+        STOP  
+    ENDIF  
+
+    OUTPUT "Enter cancellation date:"  [7]
+    INPUT cancellationDate  [7]
+    days = eventDate - cancellationDate  [7]
+    IF days < MIN_DAYS OR days > MAX_DAYS THEN
+        OUTPUT "Invalid number of days"
+        STOP
+    ENDIF
+
+    IF days <= 6 THEN
+        refundRate = 0%
+    ELSE IF days <= 29 THEN
+        refundRate = 50%
+    ELSE IF days <= 59 THEN
+        refundRate = 75%
+    ELSE
+        refundRate = 100%
+    ENDIF
+
+    refund = amountPaid * refundRate / 100  
+    amountKept = amountPaid - refund  
+
+    OUTPUT "Days remaining:", days  
+    OUTPUT "Refund percentage:", refundRate  
+    OUTPUT "Refund:", refund
+    OUTPUT "Amount kept:", amountKept
+    OUTPUT "Cancellation confirmed"
+    END 
+
