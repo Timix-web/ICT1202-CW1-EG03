@@ -120,66 +120,7 @@ int main()
 
         companyRetained = deposit - refundAmount;
 
-     printf("\n\n");
-    printf("================================================\n");
-    printf("              CANCELLATION RECEIPT\n");
-    printf("================================================\n");
-
-    printf("Receipt Number       : %d\n", receiptNumber);
-
-    printf("Client               : Ballam Events Company\n");
-
-    printf("------------------------------------------------\n");
-
-    printf("Booking Value        : UGX %d\n",
-           bookingValue);
-
-    printf("Days Before Event    : %d days\n",
-           daysBeforeEvent);
-
-    printf("------------------------------------------------\n");
-
-    printf("Deposit Rate         : %d%%\n",
-           DEPOSIT_RATE);
-
-    printf("Deposit Amount       : UGX %d\n",
-           deposit);
-
-    printf("Refund Percentage    : %d%%\n",
-           refundPercentage);
-
-    printf("Refund Amount        : UGX %d\n",
-           refundAmount);
-
-    printf("------------------------------------------------\n");
-
-    printf("Amount Retained      : UGX %d\n",
-           companyRetained);
-
-    printf("================================================\n");
-
-      printf("\nCANCELLATION SUMMARY\n");
-
-    if (refundPercentage == 0)
-    {
-        printf("Status: No refund allowed.\n");
-    }
-
-    else if (refundPercentage == 50 ||
-             refundPercentage == 75)
-    {
-        printf("Status: Partial refund allowed.\n");
-    }
-
-    else
-    {
-        printf("Status: Full deposit refund allowed.\n");
-    }
-
-    printf("\nThank you for choosing our venue!\n");
-
-    printf("================================================\n");
-
+     
     return 0;
 }
 
