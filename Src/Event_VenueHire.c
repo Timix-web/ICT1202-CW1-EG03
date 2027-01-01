@@ -1,4 +1,4 @@
-
+#include<stdio.h>
 
 #define DEPOSIT_RATE 30
 #define REFUND_0_TO_6 0
@@ -119,6 +119,8 @@ int main()
         (int)((long long)deposit * refundPercentage / 100);
 
         companyRetained = deposit - refundAmount;
-        
+
+     
     return 0;
 }
+
