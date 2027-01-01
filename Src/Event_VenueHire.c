@@ -18,6 +18,7 @@ int main()
 {
     int bookingValue;
     int daysBeforeEvent;
+    char nextChar;
 
     int deposit;
     int refundPercentage;
@@ -38,7 +39,7 @@ int main()
 
     printf("\nEnter booking value (UGX): ");
 
-    if (scanf("%d", &bookingValue) != 1)
+    if (scanf("%d%c", &bookingValue, &nextChar) != 2 || nextChar != '\n')
     {
         printf("\nERROR: Invalid booking value.\n");
         printf("Please enter a whole number.\n");
@@ -62,7 +63,7 @@ int main()
 
     printf("\nEnter days before the event (0-365): ");
 
-    if (scanf("%d", &daysBeforeEvent) != 1)
+    if (scanf("%d%c", &daysBeforeEvent, &nextChar) != 2 || nextChar != '\n')
     {
         printf("\nERROR: Invalid number of days.\n");
         printf("Please enter a whole number.\n");
