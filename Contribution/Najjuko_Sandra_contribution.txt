@@ -1,0 +1,81 @@
+NAME: NAJJUKO SANDRA
+GITHUB USER NAME: najjuko-sandra
+Registration number: VU-BIT-2607-1599-EVE
+PROJECT: EVENT AND VENUE HIRE MANAGEMENT SYSTEM
+
+ROLE: BOOKING, DEPOSIT, CANCELLATION AND REFUND PROCESS
+This is my contribution:
+// BOOKING VALUE
+
+OUTPUT "Enter booking value:"
+INPUT bookingValue
+
+IF bookingValue < MIN_BOOKING OR bookingValue > MAX_BOOKING THEN
+    OUTPUT "Invalid booking value"
+    STOP
+ENDIF
+
+// DEPOSIT CALCULATION
+
+deposit = bookingValue * DEPOSIT_RATE / 100
+
+OUTPUT "Total hire:", bookingValue
+OUTPUT "Deposit required:", deposit
+
+OUTPUT "Enter amount paid:"
+INPUT amountPaid
+
+IF amountPaid < deposit OR amountPaid > bookingValue THEN
+    OUTPUT "Invalid payment amount"
+    STOP
+ENDIF
+
+// BOOKING CONFIRMATION
+
+OUTPUT "Customer:", customerName, contact
+OUTPUT "Event:", eventName, eventType, eventDate, venue
+OUTPUT "Booking confirmed"
+
+// CANCELLATION PROCESS
+
+OUTPUT "Cancel booking? (YES/NO)"
+INPUT cancelRequest
+
+IF cancelRequest <> "YES" THEN
+    STOP
+ENDIF
+
+OUTPUT "Enter cancellation date:"
+INPUT cancellationDate
+
+days = eventDate - cancellationDate
+
+IF days < MIN_DAYS OR days > MAX_DAYS THEN
+    OUTPUT "Invalid number of days"
+    STOP
+ENDIF
+
+// REFUND CALCULATION
+
+IF days <= 6 THEN
+    refundRate = 0%
+ELSE IF days <= 29 THEN
+    refundRate = 50%
+ELSE IF days <= 59 THEN
+    refundRate = 75%
+ELSE
+    refundRate = 100%
+ENDIF
+
+refund = amountPaid * refundRate / 100
+amountKept = amountPaid - refund
+
+OUTPUT "Days remaining:", days
+OUTPUT "Refund percentage:", refundRate
+OUTPUT "Refund:", refund
+OUTPUT "Amount kept:", amountKept
+OUTPUT "Cancellation confirmed"
+
+END
+My main commits (short commits ID)
+388ad4c  Added my contribution to event hire pseudocode
