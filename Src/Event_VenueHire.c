@@ -18,6 +18,7 @@ int main()
 {
     int bookingValue;
     int daysBeforeEvent;
+    char nextChar;
 
     int deposit;
     int refundPercentage;
@@ -38,7 +39,7 @@ int main()
 
     printf("\nEnter booking value (UGX): ");
 
-    if (scanf("%d", &bookingValue) != 1)
+    if (scanf("%d%c", &bookingValue, &nextChar) != 2 || nextChar != '\n')
     {
         printf("\nERROR: Invalid booking value.\n");
         printf("Please enter a whole number.\n");
@@ -62,7 +63,7 @@ int main()
 
     printf("\nEnter days before the event (0-365): ");
 
-    if (scanf("%d", &daysBeforeEvent) != 1)
+    if (scanf("%d%c", &daysBeforeEvent, &nextChar) != 2 || nextChar != '\n')
     {
         printf("\nERROR: Invalid number of days.\n");
         printf("Please enter a whole number.\n");
@@ -120,7 +121,66 @@ int main()
 
         companyRetained = deposit - refundAmount;
 
-     
+     printf("\n\n");
+    printf("================================================\n");
+    printf("              CANCELLATION RECEIPT\n");
+    printf("================================================\n");
+
+    printf("Receipt Number       : %d\n", receiptNumber);
+
+    printf("Client               : Ballam Events Company\n");
+
+    printf("------------------------------------------------\n");
+
+    printf("Booking Value        : UGX %d\n",
+           bookingValue);
+
+    printf("Days Before Event    : %d days\n",
+           daysBeforeEvent);
+
+    printf("------------------------------------------------\n");
+
+    printf("Deposit Rate         : %d%%\n",
+           DEPOSIT_RATE);
+
+    printf("Deposit Amount       : UGX %d\n",
+           deposit);
+
+    printf("Refund Percentage    : %d%%\n",
+           refundPercentage);
+
+    printf("Refund Amount        : UGX %d\n",
+           refundAmount);
+
+    printf("------------------------------------------------\n");
+
+    printf("Amount Retained      : UGX %d\n",
+           companyRetained);
+
+    printf("================================================\n");
+
+      printf("\nCANCELLATION SUMMARY\n");
+
+    if (refundPercentage == 0)
+    {
+        printf("Status: No refund allowed.\n");
+    }
+
+    else if (refundPercentage == 50 ||
+             refundPercentage == 75)
+    {
+        printf("Status: Partial refund allowed.\n");
+    }
+
+    else
+    {
+        printf("Status: Full deposit refund allowed.\n");
+    }
+
+    printf("\nThank you for choosing our venue!\n");
+
+    printf("================================================\n");
+
     return 0;
 }
 
