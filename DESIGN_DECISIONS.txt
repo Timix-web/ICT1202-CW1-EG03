@@ -1,10 +1,10 @@
 DESIGN DECISIONS – GROUP 3, CASE 36
 
-1. **Use of Named Constants**
+1. Use of Named Constants
    All fixed rates, prices and limits will be stored as named constants to make the program easier to understand and maintain.
 
-2. **Input Validation**
+2. Input Validation
    The program will check all user inputs against the valid values provided in the test data sheet. Invalid inputs will produce a helpful error message, and the program will stop.
 
-3. **Simple Program Structure**
+3. Simple Program Structure
    The program will be divided into clear sections for input, processing and output (IPO) to make it easier for group members to understand, test and maintain.
