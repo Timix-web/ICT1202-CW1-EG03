@@ -4,6 +4,9 @@ Role: Coder
 What I produced:
 - The cancellation receipt and refund summary in Src/Event_VenueHire.c
 - Input checking that rejects decimal and mixed input
+- My personal test row screenshot (Tests/row2_Kon.png)
 My main commits (short commit IDs):
 c729b66 Added cancellation receipt
+bbb9951 Revert "Update Part of my code"
 1ce127f Reject decimal and mixed input
+8ff84ec Add my personal test row 2 screenshot
