@@ -1,0 +1,10 @@
+NAME: Arinda Peter
+GITHUB USER NAME:arindapeter26
+Registration number: VU-BIT-2607-1277-EVE
+Role: Flowchart
+
+My contribution:
+I contributed through making the last part of the flowchart. I even made the test on the program and added the screenshot in the tests folder.
+
+My main commits ( short commit ID):
+33ceca6  Add files via upload
