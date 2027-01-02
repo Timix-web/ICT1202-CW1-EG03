@@ -1,7 +1,10 @@
 Name:NAGAWA DOREN
-Github user name:lodoren-ren
-Registration number:VU-BIT-2607-2823-EVE
-Role:Input process and output table
+
+Github user name: lodoren-ren
+
+Registration number: VU-BIT-2607-2823-EVE
+
+Role:Problem analyst
 
 What i contributed:
 I contributed to the development of the input, process, and output table for the event and venue hire management system.
@@ -14,3 +17,4 @@ I also participated in organising the IPO table to show how the system receives 
 My main commits( short commit ID)
 f05898d  Add IPO_table_and_rules
 d7398d5  Move IPO table and rules to Analysis folder
+0c6965a  Update IPO_table_and_rules

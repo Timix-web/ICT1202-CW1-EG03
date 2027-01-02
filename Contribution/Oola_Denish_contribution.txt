@@ -1,0 +1,12 @@
+Name: Oola Denish Mugozi
+Reg No: VU-DIT-2607-1069-EVE
+Role: Flowchart
+Group: 3
+Course: ICT 1202 Programing Fundamentals
+Case: 36, Event and Venue Hire
+MY CONTRIBUTION:
+ -I prepared the flowchart Part A and the full flowchart from my colleague we shared the role and came up with fully flowing diagram from his Part B basing on pseudocode for our case. The flowchart shows the steps and decisions in the program.
+ -I uploaded both files to the design folder of our group repository using GitHub Desktop, and I removed a duplicate copy from the main folder.
+ My Mmain commits (short commit 1Ds):
+  -29067e2 Add full flowchart
+  -b05f3ed Add Denis flowchart Part A
