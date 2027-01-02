@@ -2,11 +2,12 @@ Name: KON CHOL MARIEL ADIJA
 Reg. number: VU-BCS-2603-3542-EVE
 Role: Coder
 What I produced:
-- The cancellation receipt and refund summary in Src/Event_VenueHire.c
-- Input checking that rejects decimal and mixed input
-- My personal test row screenshot (Tests/row2_Kon.png)
+- Cancellation receipt and input checking in Src/Event_VenueHire.c
+- Added booking and cancellation details to the program and fixed the receipts not printing
+- Personal test row 2 screenshot (Tests/row2_Kon.png)
 My main commits (short commit IDs):
 c729b66 Added cancellation receipt
-bbb9951 Revert "Update Part of my code"
 1ce127f Reject decimal and mixed input
-8ff84ec Add my personal test row 2 screenshot
+5a03255 Update program with booking and cancellation details
+60e56f0 Remove early return so receipts print
+ee6fcc8 Update row 2 screenshot
