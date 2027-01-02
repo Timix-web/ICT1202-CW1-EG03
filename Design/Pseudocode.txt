@@ -13,6 +13,11 @@ START
     CONSTANT MIN_DAYS = 0
     CONSTANT MAX_DAYS = 365
 
+    ReceiptNumber=1001
+    OUTPUT "EVENT AND VENUE HIRE SYSTEM"
+    OUTPUT"Client: Ballam Events Company"
+    OUTPUT"Group:EG03"
+
     OUTPUT "Enter customer name and contact:"  
     INPUT customerName, contact  
     OUTPUT "Enter event name, type and date:"  
@@ -53,9 +58,9 @@ START
         STOP  
     ENDIF  
 
-    OUTPUT "Enter cancellation date:"  [7]
-    INPUT cancellationDate  [7]
-    days = eventDate - cancellationDate  [7]
+    OUTPUT "Enter cancellation date:"  
+    INPUT cancellationDate  
+    days = eventDate - cancellationDate  
     IF days < MIN_DAYS OR days > MAX_DAYS THEN
         OUTPUT "Invalid number of days"
         STOP
