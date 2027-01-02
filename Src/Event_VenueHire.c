@@ -209,7 +209,6 @@ int main()
 
         return 1;
     }
-    return 0;
 
     /* BOOKING RECEIPT */
 
@@ -263,7 +262,6 @@ int main()
         printf("\nInvalid number of days.\n");
         return 1;
     }
-
     /* REFUND PERCENTAGE */
 
     if (days <= 6)
