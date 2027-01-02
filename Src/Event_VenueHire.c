@@ -210,5 +210,138 @@ int main()
         return 1;
     }
     return 0;
+
+    /* BOOKING RECEIPT */
+
+    printf("\n");
+    printf("============================================\n");
+    printf("              BOOKING RECEIPT\n");
+    printf("============================================\n");
+
+    printf("Receipt Number : %d\n", receiptNumber);
+    printf("Customer       : %s\n", customerName);
+    printf("Contact        : %s\n", contact);
+    printf("Event Name     : %s\n", eventName);
+    printf("Event Type     : %s\n", eventType);
+    printf("Event Date     : %s\n", eventDate);
+    printf("Venue          : %s\n", venue);
+
+    printf("--------------------------------------------\n");
+
+    printf("Total Hire     : UGX %d\n", bookingValue);
+    printf("Deposit        : UGX %d\n", deposit);
+    printf("Amount Paid    : UGX %d\n", amountPaid);
+    printf("Balance Due    : UGX %d\n", bookingValue - amountPaid);
+
+    printf("--------------------------------------------\n");
+
+    printf("Booking confirmed!\n");
+    printf("============================================\n");
+
+    /* CANCELLATION REQUEST */
+
+    if (!readYesNo("\nCancel booking? (YES/NO): ",
+                   &cancelRequest))
+        return 1;
+
+    if (!cancelRequest)
+    {
+        printf("\nBooking remains confirmed.\n");
+        printf("Thank you for choosing Ballam Events Company!\n");
+
+        return 0;
+    }
+
+    /* DAYS BEFORE EVENT */
+
+    if (!readInteger("\nEnter days before the event (0-365): ",
+                     &days))
+        return 1;
+
+    if (days < MIN_DAYS || days > MAX_DAYS)
+    {
+        printf("\nInvalid number of days.\n");
+        return 1;
+    }
+
+    /* REFUND PERCENTAGE */
+
+    if (days <= 6)
+    {
+        refundRate = REFUND_0_TO_6;
+    }
+    else if (days <= 29)
+    {
+        refundRate = REFUND_7_TO_29;
+    }
+    else if (days <= 59)
+    {
+        refundRate = REFUND_30_TO_59;
+    }
+    else
+    {
+        refundRate = REFUND_60_TO_365;
+    }
+
+    /* REFUND CALCULATION */
+
+    refund = (int)((long long)deposit *
+                   refundRate / 100);
+
+    amountKept = deposit - refund;
+
+    /* CANCELLATION RECEIPT */
+
+    printf("\n");
+    printf("============================================\n");
+    printf("            CANCELLATION RECEIPT\n");
+    printf("============================================\n");
+
+    printf("Receipt Number    : %d\n", receiptNumber + 1);
+    printf("Customer          : %s\n", customerName);
+    printf("Event             : %s\n", eventName);
+    printf("Venue             : %s\n", venue);
+
+    printf("--------------------------------------------\n");
+
+    printf("Booking Value     : UGX %d\n", bookingValue);
+    printf("Days Remaining    : %d days\n", days);
+
+    printf("--------------------------------------------\n");
+
+    printf("Deposit Rate      : %d%%\n", DEPOSIT_RATE);
+    printf("Deposit Amount    : UGX %d\n", deposit);
+    printf("Refund Percentage : %d%%\n", refundRate);
+    printf("Refund Amount     : UGX %d\n", refund);
+
+    printf("--------------------------------------------\n");
+
+    printf("Amount Kept       : UGX %d\n", amountKept);
+
+    printf("============================================\n");
+
+    /* CANCELLATION STATUS */
+
+    if (refundRate == 0)
+    {
+        printf("Status: No refund.\n");
+    }
+    else if (refundRate < 100)
+    {
+        printf("Status: Partial refund.\n");
+    }
+    else
+    {
+        printf("Status: Full deposit refund.\n");
+    }
+
+    printf("\nCancellation confirmed.\n");
+
+    printf("Thank you for choosing Ballam Events Company!\n");
+
+    printf("============================================\n");
+
+    return 0;
 }
+
 
