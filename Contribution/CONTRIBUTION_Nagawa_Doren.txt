@@ -1,0 +1,20 @@
+Name:NAGAWA DOREN
+
+Github user name:lodoren-ren
+
+Registration number:VU-BIT-2607-2823-EVE
+
+Role:Problem analyst
+
+What i contributed:
+I contributed to the development of the input, process, and output table for the event and venue hire management system.
+My responsibilities included;
+1. Identifying the inputs required by the system, such as event details, customer information, booking informaion and deposit payments.
+2. Identifying the processes the system performs, including calculating deposits and determining cancellation refund percentages based on the number of days before the event, and calculating the total hire costs.
+3. Identifying the expected outputs, such as booking confirmations, deposit amounts, cancellation refund amounts and cancellation confirmation and booking reports.
+I also participated in organising the IPO table to show how the system receives information, processes it and produces the outputs. 
+
+My main commits( short commit ID)
+f05898d  Add IPO_table_and_rules
+d7398d5  Move IPO table and rules to Analysis folder
+0c6965a  Update IPO_table_and_rules
