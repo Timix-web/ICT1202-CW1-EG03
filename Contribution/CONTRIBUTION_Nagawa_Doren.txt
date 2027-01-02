@@ -1,8 +1,8 @@
 Name:NAGAWA DOREN
 
-Github user name:lodoren-ren
+Github user name: lodoren-ren
 
-Registration number:VU-BIT-2607-2823-EVE
+Registration number: VU-BIT-2607-2823-EVE
 
 Role:Problem analyst
 
