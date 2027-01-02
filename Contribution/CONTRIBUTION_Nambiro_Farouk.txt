@@ -1,0 +1,22 @@
+Name:NAMBIRO FAROUK
+
+Github user name: farouk_happy
+
+Registration number: VU-BIT-2603-3117-EVE
+
+Role:Problem analyst
+
+What i contributed:
+I developed the cancellation and refund policy designer.
+
+My responsibilities included;
+1. I worked on the cancellation and refund rules. The earlier a customer cancels, the more of their deposit they get back. 
+   These rules became the decision part of our pseudocode and flowchart
+2. I also corrected the IPO table and added the project assumptions.
+3. I tested the program with row 7 of the excel sheet outputs. 
+
+My main commits( short commit ID)
+d762944 update IPO table with cancellation table and refund rules
+ee39c1b Fix IPO table and add assumptions under which the program shall run
+ee6fcc8 Testing row 7 of the c program which was succesfully running as expected
+
