@@ -1,0 +1,10 @@
+NAME:NUWAMANYA PETER
+GITHUB USER NAME:Pemoni20
+Registration number: VU-DIT-2607-3273-EVE
+Role: Tester
+
+My contribution:
+I ran the source code to check how the program executes, captured screenshots showing the source code running. i uploaded the screenshots to the tests folder in the group repository as evidence of testing.
+
+My main commits ( short commit ID):
+33ceca6  Add files via upload
