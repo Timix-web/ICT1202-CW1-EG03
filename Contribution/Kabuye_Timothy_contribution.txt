@@ -1,0 +1,22 @@
+Name:          Kabuye_Timothy
+Reg. number:   VU-BCS-2607-2077-EVE 
+Role:          Pseudocode Code Design and worked as the group leader
+What I produced: -I have worked on the initial part of the pseudocode, covering variable declarations, constants, customer and event information input, and venue availability checking. My colleague is yet to complete the remaining booking and cancellation calculations
+                                       -As a group leader I created the repository, invited everyone to became a collaborator and tried to manage all the activities during this program.
+My main commits (short commit IDs): 
+6c33b74  Added designed and README. txt
+083b209 Merge branch 'main' of https://github.com/Timix-web/ICT1202-CW1-EG03
+9a7cc7d Add main group documentation files
+ba4f75b Add my contribution statement
+1e7e87e Merge branch 'main' of https://github.com/Timix-web/ICT1202-CW1-EG03
+1ce127f Reject decimal and mixed input
+bbb9951 Revert "Update Part of my code"
+948cdbe Merge branch 'main' of https://github.com/Timix-web/ICT1202-CW1-EG03
+27daa26 Remove empty file
+5f0c4f8 Remove extra files
+1fa8c66 Add my contribution statement
+0d6d396 My Contribution
+1be3dba Merge branch 'main' of https://github.com/Timix-web/ICT1202-CW1-EG03
+388ad4c Added my contribution to event hire pseudocode
+b6a02ed My Contribution
+
